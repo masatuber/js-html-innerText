@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>index</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p>DOM 操作1</p>
+  <div id="message">  元のメッセージ</div>
+  <button id="changeButton">メッセージ変更</button>
+  <script>
+    document.getElementById("changeButton").addEventListener("click", function() {
+      document.getElementById("message").innerText = "変更後のメッセージ"
+    });
+  </script>
+</body>
+</html>
